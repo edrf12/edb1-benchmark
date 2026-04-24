@@ -1,0 +1,3 @@
+[submodule "deps/sciplot"]
+	path = deps/sciplot
+	url = https://github.com/sciplot/sciplot

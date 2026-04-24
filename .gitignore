@@ -1,0 +1,12 @@
+# Xmake cache
+.xmake/
+build/
+
+# clang cache
+.cache
+
+# Compile Commands
+compile_commands.json
+
+# MacOS Cache
+.DS_Store
